@@ -2,7 +2,33 @@
   "hash": "4025e274",
   "configHash": "83cb54cd",
   "lockfileHash": "50ffb5c1",
-  "browserHash": "2d4614dd",
-  "optimized": {},
-  "chunks": {}
+  "browserHash": "5e5290ba",
+  "optimized": {
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "d2d37efb",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "1785bcf2",
+      "needsInterop": false
+    },
+    "react-icons/fa": {
+      "src": "../../node_modules/react-icons/fa/index.mjs",
+      "file": "react-icons_fa.js",
+      "fileHash": "176a4f0a",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-RQRPIHOF": {
+      "file": "chunk-RQRPIHOF.js"
+    },
+    "chunk-CGFGLYK6": {
+      "file": "chunk-CGFGLYK6.js"
+    }
+  }
 }
