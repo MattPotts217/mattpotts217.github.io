@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './Home.scss'
 
-function App() {
+function Home() {
   const [count, setCount] = useState(0)
 
   const onClick = () => {
@@ -14,4 +14,4 @@ function App() {
   )
 }
 
-export default App
+export default Home

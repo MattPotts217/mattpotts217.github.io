@@ -1,17 +1,12 @@
-import { BrowserRouter, Link, Routes, Route } from 'react-router'
-import './index.scss'
-import App from '../home/Home.tsx';
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Navbar from '../../components/Navbar/Navbar'
+import Home from '../../pages/home/Home.tsx'
+import './app.scss';
 
-function Home() {
-  return <App />
-}
-
-function Main() {
+function App() {
   return (
     <BrowserRouter>
-      <nav>
-        <Link to="/">Home</Link> |{" "}
-      </nav>
+      <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
       </Routes>
@@ -19,5 +14,4 @@ function Main() {
   );
 }
 
-export default Main
-
+export default App
