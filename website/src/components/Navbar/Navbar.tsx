@@ -6,6 +6,9 @@ import Home from '../../pages/home/Home.tsx'
 const Navbar = () => {
   return (
     <nav className="navbar">
+      <div className="navbar-left">
+        Matt Potts
+      </div>
       <div className="navbar-right">
         <div>
           <Link to="/">Home</Link>
