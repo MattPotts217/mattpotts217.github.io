@@ -5,8 +5,7 @@ import JourneyDialog from './JourneyDialog/JourneyDialog'
 import './journey.scss'
 
 const PAGE_SIZE = 4
-// floor + 1 (not ceil) guarantees the last page has fewer than 4 entries,
-// so "The story continues…" always has room. 6 entries → pages of 4 and 2.
+
 const PAGE_COUNT = Math.floor(journey.length / PAGE_SIZE) + 1
 
 // Open on the page that holds the current year, if one is marked

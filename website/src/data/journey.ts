@@ -18,10 +18,10 @@ export const journey:JourneyEntry[] = [
         id: 0,
         title: "High School",
         years: "2019-2023",
-        summary: "High school was my first introduction to real programming. In high school, I was introduced to web development using raw HTML and JavaScript, and Java in AP Computer Science. I worked with another classmate during my senior year to create Grumblr, which was an application designed to emulate Twitter, with posts, reactions, and comments, hosted on AWS.",
+        summary: "High school was my first introduction to real programming. In high school, I was introduced to web development using raw HTML and JavaScript, and Java in AP Computer Science. I worked with another classmate during my senior year to create Grumblr, which was an application designed to emulate Twitter, with posts, reactions, and comments, hosted on AWS. I also developed an interest in Chinese, and began taking courses for it.",
         projects: ["Web Based Blackjack", "Self Hosted Website", "Company Page Redesign", "Web Based Slots", "Grumblr"],
         emblem: "",
-        courses: ["Computer Programming 1","Computer Programming 2","Computer Programming 3", "AP Computer Science"]
+        courses: ["Computer Programming 1","Computer Programming 2","Computer Programming 3", "AP Computer Science", "Chinese I, II, III"]
     },
     {
         id: 1,
@@ -30,17 +30,17 @@ export const journey:JourneyEntry[] = [
         summary: "With some introduction to computer science already under my belt, freshman year was a refresher. In this year, I brushed up on Java and got some experience working with Python.",
         projects: ["Java Command Line Blackjack", "Text Parsing"],
         emblem: "",
-        courses: ["Computer Science 1", "Computer Science 2"]
+        courses: ["Computer Science 1", "Computer Science 2", "Elementary Mandarin Chinese I & II"]
     },
     {
         id: 2,
         title: "Sophomore Year",
         years: "Aug. 2024-May 2025",
-        summary: "After taking the summer off from computer science to work, I was back into the full swing. This year got me into the weeds of computer science, teaching me algorithms, computer architecture, working with Assembly, and automata systems. It was in this year that I also joined Competitive Programming Club, where I competed it the Spring PACISE Programming Competition.",
+        summary: "After taking the summer off from computer science to work, I was back into the full swing. This year got me into the weeds of computer science, teaching me algorithms, computer architecture, working with Assembly, and automata systems. It was in this year that I also joined Competitive Programming Club, where I competed it the Spring PACISE Programming Competition. Unfortunately, this year I was no longer able to continue my courses in Mandarin at West Chester.",
         projects: ["Maze Navigation", "Text Processing"],
         achievements: ["Participating in PACISE"],
         emblem: "",
-        courses: ["Computer Science 3", "Computer Systems", "Data Structures & Algorithms", "Foundations of Computer Science"]
+        courses: ["Computer Science 3", "Computer Systems", "Data Structures & Algorithms", "Foundations of Computer Science", "Intermediate Mandarin Chinese I"]
     },
     {
         id: 3,
@@ -73,7 +73,7 @@ export const journey:JourneyEntry[] = [
         id: 6,
         title: "Senior Year",
         years: "Aug. 2025-May 2026",
-        summary: "In my final year at West Chester, I was able to work with an external client and a team of students to develop an autonomous car, with LiDAR and camera detection. I worked specifically with motor development and tuning, along with camera detection and extensive documentation. I additionally developed a security log detection pipeline placed on Kubernetes. I also took Software Security which introduced me to low-level byte manipulation hacking, scripting, and reverse engineering and Malware Analysis, which deepened my understanding of reverse engineering.",
+        summary: "In my final year at West Chester, I was able to work with an external client and a team of students to develop an autonomous car, with LiDAR and camera detection. I worked specifically with motor development and tuning, along with camera detection and extensive documentation. I additionally developed a security log detection pipeline placed on Kubernetes. I also took Software Security which introduced me to low-level byte manipulation hacking, scripting, and reverse engineering and Malware Analysis, which deepened my understanding of reverse engineering. I am currently studying for the CompTIA Security+ exam, which I intend to take at the end of January 2027.",
         projects: ["Kubernetes Log Analysis", "Autonomous Vehicle"],
         achievements: ["CompTIA Security+", "President of Men's Water Polo", "Secretary of Competitive Programming Club, AI, Machine Learning and Data Science Club, and Chinese Club", "STAR Newsletter Lead"],
         emblem: "",
