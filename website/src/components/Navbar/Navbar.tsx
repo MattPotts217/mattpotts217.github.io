@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import './Navbar.scss'
-import Home from '../../pages/home/Home.tsx'
 
 
 const Navbar = () => {
@@ -12,6 +11,7 @@ const Navbar = () => {
       <div className="navbar-right">
         <div>
           <Link to="/">Home</Link>
+          <Link to="/journey">Journey</Link>
         </div>
       </div>
     </nav>

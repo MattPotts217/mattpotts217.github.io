@@ -1,0 +1,67 @@
+.journey-dialog {
+  padding: 0;                 // padding lives on __body so backdrop clicks are detected correctly
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: #111418;
+  color: #e6e6e6;
+  max-width: min(560px, 92vw);
+  max-height: 85vh;
+
+  &::backdrop { background: rgba(0, 0, 0, 0.7); }
+
+  &__body { position: relative; padding: 2rem; }
+
+  &__title {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    font-weight: 500;
+  }
+
+  &__dates { margin-top: 0.25rem; opacity: 0.6; font-size: 0.9rem; }
+  &__image { width: 100%; margin: 1rem 0; }
+
+  &__subheading {
+    margin: 1.5rem 0 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.75rem;
+    opacity: 0.7;
+  }
+
+  &__close {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: 1.5rem;
+    line-height: 1;
+    padding: 0.25rem 0.5rem;
+  }
+
+  &__link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid currentColor;
+    color: #e6e6e6;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-size: 0.8rem;
+  }
+
+  &__close:focus-visible,
+  &__link:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+  &[open] { animation: journey-fade 150ms ease-out; }
+
+  @media (prefers-reduced-motion: reduce) {
+    &[open] { animation: none; }
+  }
+}
+
+@keyframes journey-fade {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
